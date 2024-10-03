@@ -8,6 +8,7 @@ Overview: The North Face is known for producing high-quality outdoor gear, and t
 
 Material: A soft shell exterior with a fleece lining for comfort and warmth.
 Tech Compatibility: The [pro warm gloves](https://www.elitesport.soccer/products/pro-warm-gloves/) feature touchscreen-compatible fingers, allowing users to operate their devices without removing them.
+
 ![image](https://github.com/user-attachments/assets/16d5088d-4608-4bab-9741-4e26a1f395c0)
 
 Grip: Silicone gripper palms enhance holding power.
